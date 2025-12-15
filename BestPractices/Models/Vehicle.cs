@@ -13,13 +13,13 @@ namespace Best_Practices.Models
 
         #region Properties
         public readonly Guid ID;
+        public string Id => ID.ToString();
         public virtual int Tires { get; set; }
         public string Color { get; set; }
         public string Brand { get; set; }
         public string Model { get; set; }
         public double Gas { get; set; }
         public double FuelLimit { get; set; }
-
         #endregion
 
         #region Constructors
